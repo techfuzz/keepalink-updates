@@ -1,7 +1,13 @@
 {
   "addons": {
     "keepalink@techfuzz.com": {
-      "updates": []
+      "updates": [
+        {
+          "version": "1.0.4",
+          "update_link": "https://github.com/techfuzz/keepalink-updates/releases/download/v1.0.4/b94f8fb35de645048c51-1.0.4.xpi",
+          "update_hash": "sha256:514d73e55006033c0c45148e2a7cc21b252763a9f6cc25d363b22b43aa18ef68"
+        }
+      ]
     }
   }
 }
